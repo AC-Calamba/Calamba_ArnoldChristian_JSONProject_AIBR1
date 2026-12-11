@@ -102,14 +102,10 @@ README.md
   screenshots/desktop6.png
 
   screenshots/mobile6.png
-  
+
   screenshots/desktop6light.png
 
   screenshots/mobile6light.png
-
-## Adding a new project (live data test)
-
-Add one object to the projects array in data/portfolio.json with the following fields: title, description, image, imageAlt, technologies, and link. Save the file, hard-refresh the page, and the new card appears automatically. No HTML or JavaScript changes are needed.
 
 ## Screenshots
 
