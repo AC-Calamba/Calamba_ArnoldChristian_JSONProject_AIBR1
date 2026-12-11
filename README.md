@@ -4,6 +4,8 @@ Author: Arnold Christian O. Calamba
 
 Repository: https://github.com/AC-Calamba/Calamba_ArnoldChristian_JSONProject_AIBR1
 
+Live Site: https://ac-calamba.github.io/Calamba_ArnoldChristian_JSONProject_AIBR1/
+
 ## Description
 
 A static personal portfolio website built with HTML5, CSS3, and vanilla JavaScript. All portfolio content is stored in a single JSON file, which is loaded and rendered dynamically in the browser. No frameworks, libraries, or build tools are used in the portfolio itself.
@@ -48,8 +50,30 @@ README.md
   images/project1.png
   images/project2.jpg
   images/project3.png
-  screenshots/desktop.png
-  screenshots/mobile.png
+  screenshots/desktop1.png
+  screenshots/mobile1.png
+  screenshots/desktop1light.png
+  screenshots/mobile1light.png
+  screenshots/desktop2.png
+  screenshots/mobile2.png
+  screenshots/desktop2light.png
+  screenshots/mobile2light.png
+  screenshots/desktop3.png
+  screenshots/mobile3.png
+  screenshots/desktop3light.png
+  screenshots/mobile3light.png
+  screenshots/desktop4.png
+  screenshots/mobile4.png
+  screenshots/desktop4light.png
+  screenshots/mobile4light.png
+  screenshots/desktop5.png
+  screenshots/mobile5.png
+  screenshots/desktop5light.png
+  screenshots/mobile5light.png
+  screenshots/desktop6.png
+  screenshots/mobile6.png
+  screenshots/desktop6light.png
+  screenshots/mobile6light.png
 
 ## Adding a new project (live data test)
 
