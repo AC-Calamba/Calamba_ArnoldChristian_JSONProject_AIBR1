@@ -1,6 +1,6 @@
 {
   "siteMetadata": {
-    "siteName": "Arnold Christian O. Calamba — Portfolio",
+    "siteName": "Portfolio",
     "description": "Personal portfolio of Arnold Christian O. Calamba, IT student and aspiring web developer. Built with HTML5, CSS3, vanilla JavaScript, and JSON.",
     "footerNote": "Built with HTML5, CSS3, vanilla JavaScript, and JSON. Hosted on GitHub Pages.",
     "navLinks": [
@@ -96,6 +96,14 @@
     },
     {
       "title": "ITE18 Front End Project",
+      "description": "A NUXT front end project recently made in submission to the ITE18 class.",
+      "image": "images/project3.png",
+      "imageAlt": "Screenshot of the ITE18 front end project.",
+      "technologies": ["Vue", "TypeScript", "CSS"],
+      "link": "https://github.com/AC-Calamba/ite18-nuxt-frontend"
+    },
+    {
+      "title": "LIVE TEST",
       "description": "A NUXT front end project recently made in submission to the ITE18 class.",
       "image": "images/project3.png",
       "imageAlt": "Screenshot of the ITE18 front end project.",
