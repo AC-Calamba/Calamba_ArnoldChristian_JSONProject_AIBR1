@@ -101,14 +101,6 @@
       "imageAlt": "Screenshot of the ITE18 front end project.",
       "technologies": ["Vue", "TypeScript", "CSS"],
       "link": "https://github.com/AC-Calamba/ite18-nuxt-frontend"
-    },
-    {
-      "title": "LIVE TEST",
-      "description": "A NUXT front end project recently made in submission to the ITE18 class.",
-      "image": "images/project3.png",
-      "imageAlt": "Screenshot of the ITE18 front end project.",
-      "technologies": ["Vue", "TypeScript", "CSS"],
-      "link": "https://github.com/AC-Calamba/ite18-nuxt-frontend"
     }
   ]
 }
